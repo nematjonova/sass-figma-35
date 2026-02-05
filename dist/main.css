@@ -1,0 +1,377 @@
+nav {
+  padding: 32px 150px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.2509803922);
+  justify-content: space-between;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+nav .hamburger {
+  display: none;
+}
+@media (max-width: 768px) {
+  nav .hamburger {
+    display: block;
+  }
+  nav .links {
+    display: none;
+  }
+}
+
+header {
+  padding: 52px 60px;
+}
+@media (max-width: 788px) {
+  header img {
+    width: 670px;
+    margin-left: -20px;
+  }
+}
+
+button {
+  border: none;
+  padding: 9px 26px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 15px;
+  color: #fff;
+  line-height: 27.75px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  background-color: #1400FF;
+  border-radius: 46px;
+}
+
+.first {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 100px 60px;
+}
+@media (max-width: 788px) {
+  .first {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.first .firstimgs {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.first .firsttexts {
+  width: 362px;
+  height: 598px;
+  background: #F1F1F1;
+  padding: 11px 11px;
+  top: 583px;
+  left: 1308px;
+  border-radius: 20px;
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.first .firsttexts .year {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.first .firsttexts .h3 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.first .firsttexts .h3 .lkm {
+  width: 142px;
+  height: 30px;
+  opacity: 1;
+}
+.first .firsttexts .h5 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.first .firsttexts button {
+  width: 328px;
+  height: 48px;
+  top: 538px;
+  left: 9px;
+  border-radius: 12px;
+  opacity: 1;
+  border-width: 1px;
+}
+
+.second {
+  width: 1420px;
+  background-color: #F1F1F1;
+  height: 430px;
+  top: 1231px;
+  left: 250px;
+  border-radius: 20px;
+  margin-left: 50px;
+  opacity: 1;
+  margin-bottom: 50px;
+  padding: 26px 23px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+@media (max-width: 788px) {
+  .second {
+    width: 670px;
+  }
+}
+.second .h5 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.second .cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media (max-width: 788px) {
+  .second .cards {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.second .cards .card {
+  width: 420px;
+  height: 157px;
+  top: 229px;
+  left: 932px;
+  opacity: 1;
+  gap: 7px;
+  padding-right: 15px;
+  border-right-width: 1px;
+  border-right: 1px solid #4F4F4F;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.second .cards .card h4 {
+  line-height: 120%;
+}
+
+.third .cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 49px;
+  padding: 40px;
+}
+@media (max-width: 788px) {
+  .third .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.third .cards .card {
+  width: 333px;
+  background-color: #F1F1F1;
+  height: 433px;
+  opacity: 1;
+  border-radius: 16px;
+}
+.third .cards .card .cardimg img {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+.third .cards .card .cardtext {
+  padding: 17px 31px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.third .cards .card .h5 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.third p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 11.57px;
+  color: #000;
+  line-height: 11.57px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.eight {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 50px;
+}
+@media (max-width: 788px) {
+  .eight {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+}
+.eight .card {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+footer {
+  width: 1306px;
+  height: 500px;
+  opacity: 1;
+  border-radius: 50px;
+  background: #000312;
+  margin-top: 73px;
+  margin-bottom: 73px;
+  margin-left: 107px;
+  padding: 100px 100px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+footer h3 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 26.67px;
+  color: #fff;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+footer p {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: #999AA0;
+  line-height: 27.75px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+footer h6 {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  color: #fff;
+  line-height: 100%;
+  letter-spacing: 2%;
+}
+footer .logot {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+@media (max-width: 768px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 1507px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+a {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  color: #000;
+  line-height: 27.75px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+  text-decoration: none;
+}
+
+h2 {
+  font-family: Goldman;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  color: #000;
+  line-height: 40px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 42px 70px;
+}
+@media (max-width: 788px) {
+  .text {
+    display: none;
+  }
+}
+
+h4 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: #000;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+h5 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  color: #000;
+  line-height: 150%;
+  letter-spacing: -3%;
+  vertical-align: middle;
+}
+
+h3 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: #000;
+  line-height: 150%;
+  letter-spacing: -2%;
+  vertical-align: middle;
+}
+
+h6 {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: #000;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/*# sourceMappingURL=main.css.map */

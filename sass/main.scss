@@ -1,0 +1,83 @@
+@import 'nav';
+@import 'header';
+@import 'button';
+@import 'section';
+@import 'footer';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+
+a{
+    font-family: DM Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: #000;
+line-height: 27.75px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: capitalize;
+text-decoration: none;
+}
+h2{
+    font-family: Goldman;
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+color: #000;
+line-height: 40px;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 42px 70px;
+    @media (max-width:788px) {
+        display: none;
+    }
+}
+h4{
+font-family: Plus Jakarta Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: #000;
+line-height: 100%;
+letter-spacing: 0%;
+} 
+h5{
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+color: #000;
+line-height: 150%;
+letter-spacing: -3%;
+vertical-align: middle;
+}
+h3{
+    font-family: Plus Jakarta Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+color: #000;
+line-height: 150%;
+letter-spacing: -2%;
+vertical-align: middle;
+}
+h6{
+    font-family: Plus Jakarta Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+color: #000;
+line-height: 100%;
+letter-spacing: 0%;
+}
